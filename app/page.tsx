@@ -104,7 +104,7 @@ export default function Home() {
     {
       question: 'Mennyibe kerül az első konzultáció?',
       answer:
-        'Az első konzultáció díja 30 000 Ft óránként. A konzultáció során áttekintjük az ügy körülményeit, a rendelkezésre álló iratokat és a lehetséges jogi megoldásokat.'
+        'Az első konzultáció díja 40 000 Ft óránként. A konzultáció során áttekintjük az ügy körülményeit, a rendelkezésre álló iratokat és a lehetséges jogi megoldásokat.'
     },
     {
       question: 'Mikor szükséges ügyvéd ingatlan-adásvételhez?',
